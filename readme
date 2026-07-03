@@ -1,0 +1,61 @@
+# UI Kit Help Desk
+
+## Descripción
+
+Este proyecto consiste en un **UI Kit (Design System)** desarrollado con **HTML5** y **CSS3** para una aplicación de **Help Desk**. Su objetivo es proporcionar componentes visuales reutilizables que mantengan una apariencia uniforme, moderna y accesible en toda la interfaz.
+
+## Componentes incluidos
+
+### Botones
+
+* Botón Primario
+* Botón Secundario
+* Botón Peligro
+
+### Formularios
+
+* Campo de texto
+* Campo de correo electrónico
+* Lista desplegable (Select)
+* Área de texto (Textarea)
+
+### Cards
+
+* Tarjetas para la visualización de tickets de soporte.
+
+### Badges
+
+* Prioridad Alta
+* Prioridad Media
+* Prioridad Baja
+
+## Tecnologías utilizadas
+
+* HTML5
+* CSS3
+* Git
+* GitHub
+
+## Estructura del proyecto
+
+```text
+UI-Kit-HelpDesk/
+│
+├── index.html
+├── style.css
+└── README.md
+```
+
+## Características
+
+* Diseño limpio y organizado.
+* Componentes reutilizables.
+* Diseño adaptable (Responsive Design).
+* Formularios con estilos personalizados.
+* Botones con efectos al pasar el cursor.
+* Tarjetas para mostrar información de tickets.
+* Badges para indicar el nivel de prioridad.
+
+## Autor
+
+maribel estefania zambrano cobeña
