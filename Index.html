@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Help Desk - Data Center</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f6;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ff4da6;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        .navbar a:hover {
+            background-color: white;
+            color: #ff4da6;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .alerta-exito {
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+            padding: 12px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+        }
+
+        .dashboard {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 6px solid #ff4da6;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #ff4da6;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <img src="assets/img/logo.png" alt="Logo UTM" width="150">
+
+    <h1>Sistema Help Desk — Data Center</h1>
+
+    <p>Universidad Técnica de Manabí</p>
+
+    <nav class="navbar">
+        <a href="index.html">Inicio</a>
+        <a href="reportar.html">Reportar Incidente</a>
+        <a href="tickets.html">Ver Tickets</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <h2>Bienvenido al Sistema Help Desk</h2>
+
+    <p>
+        El sistema Help Desk del Data Center de la Universidad Técnica de Manabí
+        centraliza la gestión de incidentes técnicos reportados por la comunidad
+        universitaria y da seguimiento a solicitudes de soporte relacionadas con
+        infraestructura de red, hardware y software institucional.
+    </p>
+
+    <div class="alerta-exito">
+        Sistema operando correctamente y disponible para los usuarios.
+    </div>
+
+    <h2>Resumen Estadístico</h2>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Tickets Activos</h3>
+            <p>12</p>
+            <p>Incidentes actualmente abiertos o en progreso.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tickets Resueltos Hoy</h3>
+            <p>5</p>
+            <p>Incidentes cerrados satisfactoriamente.</p>
+        </div>
+
+    </div>
+
+</main>
+
+</body>
+</html>

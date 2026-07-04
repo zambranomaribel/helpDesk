@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Incidencia - Sistema Help Desk</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f6;
+            color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ff4da6;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        .navbar a:hover {
+            background-color: white;
+            color: #ff4da6;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: #b30059;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .alerta-exito {
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+            padding: 12px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .formulario {
+            width: 50%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .formulario label {
+            font-weight: bold;
+            color: #ff4da6;
+        }
+
+        .formulario input,
+        .formulario select,
+        .formulario textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ff4da6;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="reportar.html">Reportar Incidente</a>
+    <a href="tickets.html">Ver Tickets</a>
+</nav>
+
+<h1>Reportar Nueva Incidencia</h1>
+
+<p>
+    Complete el siguiente formulario para registrar un incidente técnico.
+</p>
+
+<div class="alerta-exito">
+    Todos los reportes son revisados por el equipo de soporte técnico del Data Center.
+</div>
+
+<form class="formulario">
+
+    <label for="nombre">Nombre Completo:</label>
+    <input type="text" id="nombre" placeholder="Ingrese su nombre completo" required>
+
+    <label for="correo">Correo Institucional:</label>
+    <input type="email" id="correo" placeholder="usuario@utm.edu.ec" required>
+
+    <label for="tipo">Tipo de Incidente:</label>
+    <select id="tipo" required>
+        <option value="">Seleccione una opción</option>
+        <option>Hardware</option>
+        <option>Software</option>
+        <option>Red</option>
+        <option>Correo Institucional</option>
+    </select>
+
+    <label for="descripcion">Descripción del Problema:</label>
+    <textarea id="descripcion" placeholder="Describa el problema presentado" required></textarea>
+
+    <button class="btn" type="submit">
+        Enviar Reporte
+    </button>
+
+</form>
+
+</body>
+</html>

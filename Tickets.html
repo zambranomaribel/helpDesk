@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets - Sistema Help Desk</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f6;
+            color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ff4da6;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        .navbar a:hover {
+            background-color: white;
+            color: #ff4da6;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: #b30059;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .alerta-exito {
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+            padding: 12px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .tabla-responsive {
+            width: 90%;
+            margin: auto;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(90deg, #ff80bf, #ff4da6);
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #fff0f6;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="reportar.html">Reportar Incidente</a>
+    <a href="tickets.html">Ver Tickets</a>
+</nav>
+
+<h1>Listado de Tickets</h1>
+
+<p>
+    A continuación se muestran los tickets registrados en el sistema Help Desk
+    del Data Center de la Universidad Técnica de Manabí.
+</p>
+
+<div class="alerta-exito">
+    Se muestran los tickets registrados en el sistema Help Desk.
+</div>
+
+<div class="tabla-responsive">
+
+<table>
+
+    <tr>
+        <th>ID</th>
+        <th>Usuario</th>
+        <th>Problema</th>
+        <th>Estado</th>
+    </tr>
+
+    <tr>
+        <td>001</td>
+        <td>María Alvarado</td>
+        <td>Error de acceso al correo institucional</td>
+        <td>Abierto</td>
+    </tr>
+
+    <tr>
+        <td>002</td>
+        <td>Juan Pérez</td>
+        <td>Falla de conexión a la red</td>
+        <td>En Proceso</td>
+    </tr>
+
+    <tr>
+        <td>003</td>
+        <td>Ana López</td>
+        <td>Problema con impresora</td>
+        <td>Resuelto</td>
+    </tr>
+
+    <tr>
+        <td>004</td>
+        <td>Carlos Mendoza</td>
+        <td>Instalación de software académico</td>
+        <td>Pendiente</td>
+    </tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+# 🌸 Sistema Help Desk - Data Center
+
+Proyecto web para la gestión de incidentes técnicos del Data Center de la Universidad Técnica de Manabí.
+
+---
+
+## 📌 Descripción
+
+Este sistema permite registrar, visualizar y dar seguimiento a tickets de soporte técnico dentro de una institución educativa.
+
+---
+
+## 🚀 Funcionalidades
+
+- 🏠 Página principal con dashboard informativo  
+- 📝 Formulario para reportar incidentes  
+- 📋 Lista de tickets registrados  
+- 🎨 Diseño moderno con estilo rosado  
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+- HTML5  
+- CSS3  
+
+---
+
+## 📁 Estructura del proyecto
